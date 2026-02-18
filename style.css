@@ -1,0 +1,185 @@
+ .light-theme-img {
+    background-image: url('todo-app-main/images/bg-desktop-light.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 200px;
+ }
+
+ @media only screen and(max-width: 1440px) {.light-theme-img {
+    background-image: url('todo-app-main/images/bg-desktop-light.jpg');
+  }
+ }
+
+ @media only screen and (max-width: 375px) {.light-theme-img {
+    background-image: url('todo-app-main/images/bg-mobile-light.jpg');
+ }
+}
+
+.container {
+    display: flex;
+    width: 100%;
+   }
+
+    @media only screen and (max-width: 1440px) {.container {
+      width: 100%;
+      justify-content: center;
+      align-items: center;
+      }}
+
+   @media only screen and (max-width: 375px) {.container {
+      /* width: 100%; */
+      width: 50%;
+      justify-content: flex-start;
+      align-items: center;
+      }}
+
+.a {
+    display: flex;
+    color: white;
+    letter-spacing: 5px;
+     justify-content: center;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+   }
+
+     @media only screen and (max-width: 1440px) {
+      .a{
+         display: flex;
+         justify-content: center;
+         align-items: center; 
+         padding-left: 10px;
+        }
+     }
+
+     @media only screen and (max-width: 375px){
+      .a{
+         justify-content: flex-start !important;
+         align-items: flex-start !important;
+         padding-left: 0 !important;
+         margin-left: 0 !important;
+         background-color: red !important;
+         }
+     }
+.container {
+   width: 100%;
+}
+
+#outputText
+{  display: flex;
+   flex-direction: column;
+   justify-content: flex-start;
+   align-items: flex-start;
+   color: #234C6A;
+   width: 20%;
+   height: 300px;
+   /* margin: 20px auto; */
+   background-color: #F9F8F6;
+   padding: 10px 60px;
+   margin: 15px auto;
+   overflow-y: auto;
+}
+
+#outputText::-webkit-scrollbar {
+   display: none;       /* Hides the scrollbar */
+}
+
+@media only screen and (max-width: 1440px){
+#outputText{
+   display: flex;
+   justify-content: flex-start;
+   align-items: flex-start;
+   width: 50%;
+   max-width: 300px;
+   margin: 15px auto;
+    padding: 10px 35px;
+   /* padding-left: 10px; */
+    }}
+
+@media only screen and (max-width: 375px){
+#outputText{
+display: flex;
+align-items: center;
+justify-content: center;
+/* width: auto; */
+max-width: 200px;
+padding: 10px 20px;
+margin: 15px auto;
+}}
+
+#inputText {
+   display: flex;
+   /* justify-content: flex-start; */
+   align-items: flex-start;
+   color: #234C6A;
+   background-color: #F9F8F6;
+   /* width: 20%; */
+   height: 20px;
+   margin: 15px auto;
+   padding: 10px 130px;
+   min-width: 0;
+   width: auto;
+   border: none;
+   }
+
+   @media only screen and (max-width: 1440px){
+   #inputText{
+   display: flex;
+   /* width: 20%; */
+   max-width: 50%;
+   width: auto;
+   align-items: flex-start; 
+   justify-content: flex-start;
+   padding: 10px 90px;
+   margin: 15px auto;
+   /* padding: 10px 40px; */
+   }}
+
+   @media only screen and (max-width: 375px){
+#inputText{
+display: flex;
+align-items: center;
+justify-content: flex-start;
+width: auto;
+}}
+
+.todo-Checkbox {
+   display: flex;
+   /* flex-direction: row; */
+   align-items: flex-start;
+   justify-content: flex-start;
+   width: 1.3em;
+   height: 1.3em;
+   /* gap: 10px; */
+   flex-shrink: 0;
+   /* margin: 0;
+   padding: 0; */
+   }
+
+.todoTaskText {
+  display: flex;
+  align-items:flex-start;
+  /* justify-content: flex-start; */
+  /* flex-direction: row; */
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  width: 100%;
+  gap: 10px;
+  white-space: nowrap;
+  color: #233D4D;
+  }
+
+.close-button {
+   display: flex;
+   appearance: none;
+   background: none;
+   border: none;
+   align-items: center;
+   justify-content: center;
+   margin-left: auto;
+   width: 1.3em;
+   height: 1.3em;
+   flex-shrink: 0;
+   color: #233D4D;
+   }
+
